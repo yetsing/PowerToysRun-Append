@@ -1,0 +1,160 @@
+<?xml version="1.0" encoding="utf-8"?>
+<root>
+  <xsd:schema id="root" xmlns="" xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:msdata="urn:schemas-microsoft-com:xml-msdata">
+    <xsd:import namespace="http://www.w3.org/XML/1998/namespace" />
+    <xsd:element name="root" msdata:IsDataSet="true">
+      <xsd:complexType>
+        <xsd:choice maxOccurs="unbounded">
+          <xsd:element name="metadata">
+            <xsd:complexType>
+              <xsd:sequence>
+                <xsd:element name="value" type="xsd:string" minOccurs="0" />
+              </xsd:sequence>
+              <xsd:attribute name="name" use="required" type="System.String" />
+              <xsd:attribute name="type" type="System.String" />
+              <xsd:attribute name="mimetype" type="System.String" />
+              <xsd:attribute ref="xml:space" />
+            </xsd:complexType>
+          </xsd:element>
+          <xsd:element name="assembly">
+            <xsd:complexType>
+              <xsd:attribute name="alias" type="System.String" />
+              <xsd:attribute name="name" type="System.String" />
+            </xsd:complexType>
+          </xsd:element>
+          <xsd:element name="data">
+            <xsd:complexType>
+              <xsd:sequence>
+                <xsd:element name="value" type="xsd:string" minOccurs="0" msdata:Ordinal="1" />
+                <xsd:element name="comment" type="xsd:string" minOccurs="0" msdata:Ordinal="2" />
+              </xsd:sequence>
+              <xsd:attribute name="name" type="System.String" use="required" msdata:Ordinal="1" />
+              <xsd:attribute name="type" type="System.String" msdata:Ordinal="3" />
+              <xsd:attribute name="mimetype" type="System.String" msdata:Ordinal="4" />
+              <xsd:attribute ref="xml:space" />
+            </xsd:complexType>
+          </xsd:element>
+          <xsd:element name="resheader">
+            <xsd:complexType>
+              <xsd:sequence>
+                <xsd:element name="value" type="System.String" minOccurs="0" msdata:Ordinal="1" />
+              </xsd:sequence>
+              <xsd:attribute name="name" type="System.String" use="required" />
+            </xsd:complexType>
+          </xsd:element>
+        </xsd:choice>
+      </xsd:complexType>
+    </xsd:element>
+  </xsd:schema>
+  <resheader name="resmimetype">
+    <value>text/microsoft-resx</value>
+  </resheader>
+  <resheader name="version">
+    <value>2.0</value>
+  </resheader>
+  <resheader name="reader">
+    <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <resheader name="writer">
+    <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <data name="plugin_name" xml:space="preserve">
+    <value>Append</value>
+  </data>
+  <data name="plugin_description" xml:space="preserve">
+    <value>将输入内容追加到指定文件末尾，支持前缀映射与默认文件</value>
+  </data>
+  <data name="setting_prefix_mappings_label" xml:space="preserve">
+    <value>前缀与文件映射</value>
+  </data>
+  <data name="setting_prefix_mappings_description" xml:space="preserve">
+    <value>每行一条：前缀=文件路径。支持空行、# 注释、双引号、%ENV% 与 ~ 展开；重复前缀以后者为准</value>
+  </data>
+  <data name="setting_prefix_mappings_placeholder" xml:space="preserve">
+    <value>todo=%USERPROFILE%\notes\todo.md</value>
+  </data>
+  <data name="setting_default_file_label" xml:space="preserve">
+    <value>默认文件路径（可选）</value>
+  </data>
+  <data name="setting_default_file_description" xml:space="preserve">
+    <value>输入未匹配任何前缀时追加到此文件；留空则仅提示未匹配</value>
+  </data>
+  <data name="setting_default_file_placeholder" xml:space="preserve">
+    <value>%USERPROFILE%\notes\inbox.md</value>
+  </data>
+  <data name="setting_include_timestamp_label" xml:space="preserve">
+    <value>在行首附带时间戳</value>
+  </data>
+  <data name="setting_include_timestamp_description" xml:space="preserve">
+    <value>启用后按 yyyy-MM-dd HH:mm:ss {content} 格式追加；关闭则纯文本追加</value>
+  </data>
+  <data name="setting_auto_create_file_label" xml:space="preserve">
+    <value>自动创建缺失的文件和父目录</value>
+  </data>
+  <data name="setting_auto_create_file_description" xml:space="preserve">
+    <value>关闭时，目标文件不存在将提示错误且不会创建文件</value>
+  </data>
+  <data name="result_append_title" xml:space="preserve">
+    <value>追加到 {0}：{1}</value>
+  </data>
+  <data name="result_default_target_name" xml:space="preserve">
+    <value>默认文件</value>
+  </data>
+  <data name="result_append_subtitle" xml:space="preserve">
+    <value>写入 {0} -> {1}</value>
+  </data>
+  <data name="result_complete_prefix_title" xml:space="preserve">
+    <value>{0}</value>
+  </data>
+  <data name="result_complete_prefix_subtitle" xml:space="preserve">
+    <value>回车补全前缀并继续输入 | 目标：{0}</value>
+  </data>
+  <data name="result_empty_prefix_title" xml:space="preserve">
+    <value>请输入要追加到 {0} 的内容</value>
+  </data>
+  <data name="result_empty_prefix_subtitle" xml:space="preserve">
+    <value>当前内容为空，不会写入空行 | 目标：{0}</value>
+  </data>
+  <data name="result_no_config_title" xml:space="preserve">
+    <value>尚未配置任何前缀或默认文件</value>
+  </data>
+  <data name="result_no_config_subtitle" xml:space="preserve">
+    <value>请在 PowerToys 设置 -> PowerToys Run -> Append 中添加前缀映射或默认文件路径</value>
+  </data>
+  <data name="result_no_match_title" xml:space="preserve">
+    <value>未匹配前缀：{0}</value>
+  </data>
+  <data name="result_no_match_subtitle" xml:space="preserve">
+    <value>请使用已配置的前缀，或在插件设置中配置默认文件路径</value>
+  </data>
+  <data name="context_open_file" xml:space="preserve">
+    <value>打开文件 (Ctrl+O)</value>
+  </data>
+  <data name="context_reveal_file" xml:space="preserve">
+    <value>在资源管理器中显示 (Ctrl+Shift+O)</value>
+  </data>
+  <data name="context_copy_path" xml:space="preserve">
+    <value>复制文件路径 (Ctrl+C)</value>
+  </data>
+  <data name="error_append_failed_title" xml:space="preserve">
+    <value>Append 写入失败</value>
+  </data>
+  <data name="error_open_file_failed" xml:space="preserve">
+    <value>无法打开目标文件：{0}</value>
+  </data>
+  <data name="error_reveal_file_failed" xml:space="preserve">
+    <value>无法打开资源管理器：{0}</value>
+  </data>
+  <data name="error_copy_path_failed" xml:space="preserve">
+    <value>无法复制文件路径：{0}</value>
+  </data>
+  <data name="error_file_not_found" xml:space="preserve">
+    <value>目标文件不存在（已关闭自动创建）：{0}</value>
+  </data>
+  <data name="error_invalid_path" xml:space="preserve">
+    <value>目标文件路径无效：{0}</value>
+  </data>
+  <data name="error_empty_content" xml:space="preserve">
+    <value>追加内容不能为空</value>
+  </data>
+</root>

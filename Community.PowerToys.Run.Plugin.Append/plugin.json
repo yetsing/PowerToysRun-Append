@@ -1,0 +1,14 @@
+{
+  "ID": "B8F4E2D19C7A46B3A5E0D21F8C3A9E47",
+  "ActionKeyword": ">>",
+  "Disabled": false,
+  "IsGlobal": false,
+  "Name": "Append",
+  "Author": "yetsing",
+  "Version": "1.0.0",
+  "Language": "csharp",
+  "Website": "",
+  "ExecuteFileName": "Community.PowerToys.Run.Plugin.Append.dll",
+  "IcoPathDark": "Images\\Append.dark.png",
+  "IcoPathLight": "Images\\Append.light.png"
+}
