@@ -12,6 +12,11 @@
 - 追加成功后直接关闭 PowerToys Run 窗口；写入失败时弹窗提示并保留输入内容。
 - 右键菜单提供：打开文件（`Ctrl+O`）、在资源管理器中显示（`Ctrl+Shift+O`）、复制文件路径（`Ctrl+C`）。
 
+## 运行与开发前提
+
+- Windows 10/11，已安装 Microsoft PowerToys 并启用 PowerToys Run。
+- 本地构建与测试需安装 .NET 9 SDK（`net9.0-windows`）。
+
 ## 配置示例
 
 打开 `PowerToys 设置 -> PowerToys Run -> Append`：
@@ -44,10 +49,15 @@ dotnet build PowerToysRun-Append.sln -c Debug -p:Platform=x64
 dotnet build PowerToysRun-Append.sln -c Release -p:Platform=x64
 
 # 运行测试
-dotnet test Community.PowerToys.Run.Plugin.Append.Tests\Community.PowerToys.Run.Plugin.Append.Tests.csproj -p:Platform=x64
+dotnet test Community.PowerToys.Run.Plugin.Append.Tests/Community.PowerToys.Run.Plugin.Append.Tests.csproj -c Release -p:Platform=x64
 
-# 部署到本机 PowerToys 并重启（请先关闭重要编辑）
-.\Community.PowerToys.Run.Plugin.Append\debug.ps1 -Configuration Debug -Platform x64
+# 部署到本机 PowerToys 并重启（会结束并重启 PowerToys 进程，请先保存手头编辑）
+.\Community.PowerToys.Run.Plugin.Append\debug.ps1 -Configuration Release -Platform x64
 ```
 
-打包 Release 产物可运行 `.\Community.PowerToys.Run.Plugin.Append\release.ps1`。
+打包 `x64` 与 `ARM64` Release 压缩包可运行 `.\Community.PowerToys.Run.Plugin.Append\release.ps1`。
+
+## 相关文档
+
+- [项目进度与验证](ROADMAP.md)
+- [项目工程规范](AGENTS.md)
